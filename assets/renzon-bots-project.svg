@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Renzon Bots</title>
+  <desc id="d">Discord Automation &amp; Community Management. Automation and management tools for Discord communities: administration, support workflows, tickets, logs and FiveM integrations.</desc>
+  <defs>
+    <radialGradient id="glow" cx="92%" cy="10%" r="70%">
+      <stop offset="0" stop-color="#00C896" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#00C896" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#00C896" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#9DFFE2" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#00C896" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="840" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <rect width="840" height="300" fill="#101415"/>
+    <rect width="840" height="300" fill="url(#glow)"/>
+    <g transform="translate(690 120)" fill="none" stroke="#00C896"><rect x="-52" y="-40" width="104" height="80" rx="16" stroke-opacity="0.35"/><circle cx="-18" cy="-2" r="6" fill="#00C896" stroke="none" opacity="0.8"/><circle cx="18" cy="-2" r="6" fill="#00C896" stroke="none" opacity="0.8"/><path d="M-80 0H-52M52 0H80M0 -40V-64" stroke-opacity="0.4" stroke-dasharray="3 4"/><circle cy="-68" r="4" fill="#9DFFE2" stroke="none"/></g>
+    <rect x="0" y="0" width="840" height="1.5" fill="url(#edge)"/>
+    <text x="44" y="56" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2.5" fill="#6B7C7A">02  ·  DISCORD AUTOMATION &amp; COMMUNITY MANAGEMENT</text>
+    <text x="44" y="128" font-size="38" font-weight="700" letter-spacing="-1" fill="#F5F7F7">Renzon Bots</text>
+    <text x="44" y="178" font-size="17" fill="#A9B6B4">Automation and management tools for Discord communities: administration,</text><text x="44" y="204" font-size="17" fill="#A9B6B4">support workflows, tickets, logs and FiveM integrations.</text>
+    <g transform="translate(44 256)" font-size="13.5">
+      <rect y="-17" width="197.2" height="26" rx="13" fill="#151B1C" stroke="#1F2A2A"/>
+      <circle cx="14" cy="-4" r="3.5" fill="#38E39B"/>
+      <text x="24" y="0.5" fill="#A9B6B4">Available as a service</text>
+    </g>
+    <text x="796" y="260" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#00C896">renzondev.com.br ↗</text>
+    <rect x="0.5" y="0.5" width="839" height="299" rx="18" fill="none" stroke="#1F2A2A"/>
+  </g>
+</svg>

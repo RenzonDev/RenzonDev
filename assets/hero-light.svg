@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Renzon Maximo</title>
+  <desc id="d">Technical Founder, Software Developer and Product Builder. Building at the intersection of AI, software and entertainment.</desc>
+  <defs>
+    <radialGradient id="g1" cx="78%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#008F6B" stop-opacity="0.22"/>
+      <stop offset="0.45" stop-color="#008F6B" stop-opacity="0.055"/>
+      <stop offset="1" stop-color="#F6F8F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="8%" cy="110%" r="45%">
+      <stop offset="0" stop-color="#00A37A" stop-opacity="0.077"/>
+      <stop offset="1" stop-color="#F6F8F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#008F6B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00A37A" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#008F6B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#0B1211"/>
+      <stop offset="1" stop-color="#0E3B31"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#DCE5E2" stroke-width="1" opacity="0.8"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.9"/>
+    </linearGradient>
+    <mask id="gm"><rect width="1280" height="400" fill="url(#fade)"/></mask>
+    <clipPath id="clip"><rect width="1280" height="400" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="400" fill="#F6F8F7"/>
+    <rect width="1280" height="400" fill="url(#grid)" mask="url(#gm)"/>
+    <rect width="1280" height="400" fill="url(#g1)"/>
+    <rect width="1280" height="400" fill="url(#g2)"/>
+    <!-- fluid light lines -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M560 420 C 760 300, 860 120, 1300 70" stroke="url(#line)" stroke-width="1.4" opacity="0.9"/>
+      <path d="M620 430 C 820 320, 930 170, 1300 130" stroke="url(#line)" stroke-width="1" opacity="0.6"/>
+      <path d="M690 440 C 880 350, 1000 230, 1300 200" stroke="url(#line)" stroke-width="0.8" opacity="0.4"/>
+      <path d="M760 450 C 940 380, 1070 300, 1300 275" stroke="url(#line)" stroke-width="0.6" opacity="0.25"/>
+    </g>
+    <!-- abstract orbit mark -->
+    <g transform="translate(1030 196)" fill="none" stroke="#008F6B">
+      <circle r="118" stroke-opacity="0.18"/>
+      <circle r="84" stroke-opacity="0.28" stroke-dasharray="2 6"/>
+      <circle r="48" stroke-opacity="0.45"/>
+      <circle r="6" fill="#00A37A" stroke="none"/>
+      <circle cx="84" cy="0" r="3.5" fill="#008F6B" stroke="none"/>
+      <circle cx="-34" cy="-111" r="2.5" fill="#00A37A" stroke="none" opacity="0.8"/>
+    </g>
+    <!-- content -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+      <g transform="translate(80 96)">
+        <rect width="10" height="10" rx="2" fill="#008F6B"/>
+        <text x="22" y="9.5" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="3" fill="#5C6B69">GITHUB / RENZONDEV</text>
+      </g>
+      <text x="76" y="200" font-size="76" font-weight="700" letter-spacing="-2" fill="url(#name)">RENZON MAXIMO</text>
+      <text x="80" y="248" font-size="22" font-weight="500" fill="#3E4C4A">Technical Founder <tspan fill="#008F6B">·</tspan> Software Developer <tspan fill="#008F6B">·</tspan> Product Builder</text>
+      <rect x="80" y="282" width="40" height="2" fill="#008F6B"/>
+      <text x="80" y="320" font-size="18" fill="#5C6B69">Building at the intersection of <tspan fill="#0B1211" font-weight="600">AI</tspan>, <tspan fill="#0B1211" font-weight="600">software</tspan> and <tspan fill="#0B1211" font-weight="600">entertainment</tspan>.</text>
+    </g>
+    <rect x="0.5" y="0.5" width="1279" height="399" rx="20" fill="none" stroke="#DCE5E2"/>
+  </g>
+</svg>

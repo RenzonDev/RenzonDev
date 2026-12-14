@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 150" width="1280" height="150" role="img" aria-labelledby="t">
+  <title id="t">Renzon Maximo — Building products. Solving problems. Creating opportunities.</title>
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#00C896" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00C896" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00C896" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="g" cx="50%" cy="0%" r="40%">
+      <stop offset="0" stop-color="#00C896" stop-opacity="0.24750000000000003"/>
+      <stop offset="1" stop-color="#00C896" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="150" fill="url(#g)"/>
+  <rect x="240" y="20" width="800" height="1" fill="url(#l)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="640" y="78" font-size="22" font-weight="600" letter-spacing="6" fill="#F5F7F7">RENZON MAXIMO</text>
+    <text x="640" y="110" font-size="15" fill="#6B7C7A">Building products<tspan fill="#00C896">.</tspan>  Solving problems<tspan fill="#00C896">.</tspan>  Creating opportunities<tspan fill="#00C896">.</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Personal Portfolio</title>
+  <desc id="d">Software Engineering &amp; Personal Branding. My professional portfolio and studio site, built with React, Vite and Three.js, available in Portuguese, English and Spanish.</desc>
+  <defs>
+    <radialGradient id="glow" cx="92%" cy="10%" r="70%">
+      <stop offset="0" stop-color="#00C896" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#00C896" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#00C896" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#9DFFE2" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#00C896" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="840" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <rect width="840" height="300" fill="#101415"/>
+    <rect width="840" height="300" fill="url(#glow)"/>
+    <g transform="translate(690 120)" fill="none" stroke="#00C896"><path d="M-60 -40H60V40H-60Z" stroke-opacity="0.3"/><path d="M-60 -22H60" stroke-opacity="0.3"/><circle cx="-48" cy="-31" r="2.5" fill="#00C896" stroke="none"/><circle cx="-39" cy="-31" r="2.5" fill="#00C896" stroke="none" opacity="0.6"/><path d="M-40 -4H10M-40 10H30M-40 24H-4" stroke="#9DFFE2" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/></g>
+    <rect x="0" y="0" width="840" height="1.5" fill="url(#edge)"/>
+    <text x="44" y="56" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2.5" fill="#6B7C7A">03  ·  SOFTWARE ENGINEERING &amp; PERSONAL BRANDING</text>
+    <text x="44" y="128" font-size="38" font-weight="700" letter-spacing="-1" fill="#F5F7F7">Personal Portfolio</text>
+    <text x="44" y="178" font-size="17" fill="#A9B6B4">My professional portfolio and studio site, built with React, Vite and</text><text x="44" y="204" font-size="17" fill="#A9B6B4">Three.js, available in Portuguese, English and Spanish.</text>
+    <g transform="translate(44 256)" font-size="13.5">
+      <rect y="-17" width="60.4" height="26" rx="13" fill="#151B1C" stroke="#1F2A2A"/>
+      <circle cx="14" cy="-4" r="3.5" fill="#38E39B"/>
+      <text x="24" y="0.5" fill="#A9B6B4">Live</text>
+    </g>
+    <text x="796" y="260" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#00C896">renzondev.com.br/perfil ↗</text>
+    <rect x="0.5" y="0.5" width="839" height="299" rx="18" fill="none" stroke="#1F2A2A"/>
+  </g>
+</svg>
